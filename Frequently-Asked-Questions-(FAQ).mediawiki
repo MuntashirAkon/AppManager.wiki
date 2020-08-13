@@ -1,4 +1,4 @@
-You can ask a question by [https://github.com/MuntashirAkon/AppManager/issues/new creating a new issue] or ask me directly on our [https://t.me/AppManagerAndroid Telegram Support Group]. It is recommended that you should read the instruction within the app before asking any questions. In this page, '''App Manager''' will be known as '''AM'''
+You can ask a question by [https://github.com/MuntashirAkon/AppManager/issues/new creating a new issue] or ask me directly on our [https://t.me/AppManagerAndroid Telegram Support Group]. It is recommended that you should read the instruction within the app before asking any questions. In this page, '''App Manager''' will be known as '''AM'''.
 
 __TOC__
 
@@ -17,3 +17,6 @@ AM blocks the component again using Intent Firewall (IFW). They are not unblocke
 
 === What is global component blocking? ===
 When you block a component in the App Details page, the blocking is not applied by default. Blocking is only applied when you apply blocking in the menu. If you enable global component blocking, blocking will be applied as soon as you block a component. If you choose to block trackers, however, blocking is applied automatically regardless of the settings. You can also remove blocking for an app simply by remove blocking from the same menu in the App Details page. Since the default behaviour gives you more control over apps, global component blocking should be disabled.
+
+=== How to unblock the tracker components blocked using 1-Click Ops or Batch Ops? ===
+Some apps may misbehave due to dependency of the tracker components blocked by AM. In v2.5.12 (to be released soon), there is an option to unblock tracker components in the 1-Click Ops page. However, in previous versions, there is no such options. To unblock these tracker, first go to the '''App Details''' page of the app that is misbehaving. Then, switching to the ''Activities'' tab, click on the '''Remove rules''' options in the top-right menu. All the blocking rules related to components will be removed immediately. Alternatively, If you have found the component that is causing the issue, you can unblock the component by clicking on the '''unblock''' button next to the component name. If you have enabled ''global component blocking'' in Settings, disable it first as the option will not be visible when it is enabled.
