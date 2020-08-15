@@ -1,1 +1,1 @@
-Wiki is move here: https://muntashirakon.github.io/AppManager
+Wiki is moved here: https://muntashirakon.github.io/AppManager
